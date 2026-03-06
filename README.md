@@ -6,6 +6,10 @@ The goal of this project is to separate business logic from cross-cutting concer
 
 Instead of embedding observability logic inside application code, dedicated sidecar containers handle logging and metrics enrichment independently.
 
+## Demo Video
+
+Watch the walkthrough here: https://youtu.be/NlMDSsV2pmo
+
 ---
 
 ## 🏗️ Architecture Overview
